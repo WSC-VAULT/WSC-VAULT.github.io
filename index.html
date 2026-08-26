@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Mystery Pack Checklists</title>
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background: #111;
+            color: white;
+        }
+
+        header {
+            background: #1b1b1b;
+            padding: 25px;
+            text-align: center;
+        }
+
+        header h1 {
+            margin: 0;
+            font-size: 32px;
+        }
+
+        header p {
+            color: #aaa;
+        }
+
+        .container {
+            max-width: 1100px;
+            margin: auto;
+            padding: 30px 20px;
+        }
+
+        .search {
+            width: 100%;
+            padding: 15px;
+            font-size: 16px;
+            border-radius: 8px;
+            border: none;
+            box-sizing: border-box;
+            margin-bottom: 25px;
+        }
+
+        .packs {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 20px;
+        }
+
+        .pack {
+            background: #1d1d1d;
+            border-radius: 12px;
+            padding: 25px;
+            border: 1px solid #333;
+        }
+
+        .pack h2 {
+            margin-top: 0;
+        }
+
+        .pack button {
+            background: white;
+            color: black;
+            border: none;
+            padding: 12px 18px;
+            border-radius: 7px;
+            cursor: pointer;
+            font-weight: bold;
+        }
+
+        .pack button:hover {
+            background: #ddd;
+        }
+
+        footer {
+            text-align: center;
+            padding: 30px;
+            color: #777;
+        }
+    </style>
+</head>
+
+<body>
+
+<header>
+    <h1>MYSTERY PACK CHECKLISTS</h1>
+    <p>Browse our sports card mystery pack checklists</p>
+</header>
+
+<div class="container">
+
+    <input
+        class="search"
+        type="text"
+        placeholder="Search for a player, team, or card..."
+    >
+
+    <div class="packs">
+
+        <div class="pack">
+            <h2>🏒 NHL Mystery Packs</h2>
+            <p>Browse NHL mystery pack checklists and chase cards.</p>
+            <button>View Checklist</button>
+        </div>
+
+        <div class="pack">
+            <h2>🏀 NBA Mystery Packs</h2>
+            <p>Browse NBA mystery pack checklists and chase cards.</p>
+            <button>View Checklist</button>
+        </div>
+
+        <div class="pack">
+            <h2>🏈 NFL Mystery Packs</h2>
+            <p>Browse NFL mystery pack checklists and chase cards.</p>
+            <button>View Checklist</button>
+        </div>
+
+        <div class="pack">
+            <h2>⚾ MLB Mystery Packs</h2>
+            <p>Browse MLB mystery pack checklists and chase cards.</p>
+            <button>View Checklist</button>
+        </div>
+
+    </div>
+
+</div>
+
+<footer>
+    Mystery Pack Checklists
+</footer>
+
+</body>
+</html>
